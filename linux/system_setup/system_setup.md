@@ -135,7 +135,9 @@ gsettings set org.gnome.desktop.wm.keybindings switch-to-workspace-down "[]"
 
 ```
 
-Если слетел драйвер, например при обновлении ядра ubuntu
+Если слетел видео драйвер, например при обновлении ядра ubuntu.
+
+#video #driver #gpu #nvidia
 
 ```sh
 sudo ubuntu-drivers autoinstall
