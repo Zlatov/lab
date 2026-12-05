@@ -17,23 +17,21 @@ alias xopen='xdg-open'
 
 
 
-# Быстрый доступ (cd+Tab,Tab) к переходу в директорию.
+# Быстрый доступ (cd + Tab,Tab) к переходу в директорию.
 alias cdprojects='cd ~/projects'
 
 # my
 alias cdlab='cd ~/projects/my/lab'
 alias cdzlatovsu='cd ~/projects/my/zlatovsu'
-alias cdshop='cd ~/projects/my/shop'
-alias cdjslab='cd ~/projects/my/js-lab.ru'
 alias cdilorem='cd ~/projects/my/ilorem'
 alias cdimenu='cd ~/projects/my/imenu'
 alias cdagofolio='cd ~/projects/my/agofolio'
 alias cdprioritize='cd ~/projects/my/prioritize'
-alias cdstore='cd ~/projects/my/store'
-alias cdtanki='cd ~/projects/my/tanki'
 alias cdnestedul='cd ~/projects/my/nestedul'
 alias cdnestedulweb='cd ~/projects/my/nestedulweb'
+alias cdskolkometrov='cd ~/projects/my/skolkometrov'
 alias claude-clean-del='~/.claude/scripts/clean-del-sessions.sh'
+
 npmpatch() {
     local message otp
     read -rp "Что изменилось: " message
@@ -70,13 +68,7 @@ npmmajor() {
 
 # zenon
 alias cdminilight='cd ~/projects/zenon/mini-light'
-alias cdadmin='cd ~/projects/zenon/admin'
-alias cdframework='cd ~/projects/zenon/framework'
-alias cdmarket='cd ~/projects/zenon/market'
-alias cdtasker='cd ~/projects/zenon/tasker'
-alias cdforum='cd ~/projects/zenon/sign-forum'
 alias cdzenonline='cd ~/projects/zenon/zenonline'
-alias cdvesta='cd ~/projects/dmproger/vesta-api'
 alias cdinfo='cd ~/projects/zenon/info'
 
 
